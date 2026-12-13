@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Về chúng tôi — Matcha Lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matcha-bright': '#8AB84B',
+        'cream-canvas': '#F4EAD2',
+        'success': '#2E6F40',
+        'warning': '#B45309',
+        'light-primary': '#0D2C18',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24422C',
+        'light-on-primary-container': '#8DAE92',
+        'light-secondary': '#426900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BEEF7B',
+        'light-on-secondary-container': '#456E00',
+        'light-tertiary': '#3E1E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5D3000',
+        'light-on-tertiary-container': '#E29450',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1F1B11',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E2D9C9',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF3E2',
+        'light-surface-container': '#F6EDDC',
+        'light-surface-container-high': '#F0E7D7',
+        'light-surface-container-highest': '#EBE1D1',
+        'light-on-surface': '#1F1B11',
+        'light-surface-variant': '#DEE4DB',
+        'light-on-surface-variant': '#424842',
+        'light-outline': '#727971',
+        'light-outline-variant': '#C2C8C0',
+        'light-inverse-surface': '#353025',
+        'light-inverse-on-surface': '#F9F0DF',
+        'light-inverse-primary': '#ADCFB1',
+        'dark-primary': '#ADCFB1',
+        'dark-on-primary': '#183621',
+        'dark-primary-container': '#24422C',
+        'dark-on-primary-container': '#8DAE92',
+        'dark-secondary': '#A5D564',
+        'dark-on-secondary': '#203600',
+        'dark-secondary-container': '#466E00',
+        'dark-on-secondary-container': '#BEF07B',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2700',
+        'dark-tertiary-container': '#5D3000',
+        'dark-on-tertiary-container': '#E29450',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130A',
+        'dark-on-background': '#EBE1D1',
+        'dark-surface': '#17130A',
+        'dark-surface-dim': '#17130A',
+        'dark-surface-bright': '#3E392D',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B11',
+        'dark-surface-container': '#231F15',
+        'dark-surface-container-high': '#2E2A1F',
+        'dark-surface-container-highest': '#393429',
+        'dark-on-surface': '#EBE1D1',
+        'dark-surface-variant': '#424842',
+        'dark-on-surface-variant': '#C2C8C0',
+        'dark-outline': '#8C928B',
+        'dark-outline-variant': '#424842',
+        'dark-inverse-surface': '#EBE1D1',
+        'dark-inverse-on-surface': '#353025',
+        'dark-inverse-primary': '#46654D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Quicksand:wght@600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Top Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="../assets/images/screen2.png" alt="Matcha Lab Logo" class="w-10 h-10 rounded-lg object-cover">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-primary leading-tight">MATCHA LAB</span>
+          <span class="font-body text-label-sm text-light-secondary tracking-wide">FRESH. FUN. BUBBLES</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden xl:flex items-center gap-4">
+        <a href="index.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Trang chủ</a>
+        <a href="menu.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Thực đơn</a>
+        <a href="customize-matcha.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Tự pha Matcha</a>
+        <a href="promotions.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Khuyến mãi</a>
+        <a href="stores.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Cửa hàng</a>
+        <a href="blog.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Blog</a>
+        <a href="about.html" class="font-body text-label-md text-light-primary border-b-2 border-light-primary py-1 shrink-0">Về chúng tôi</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="cart.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm flex items-center justify-center tabular-nums">2</span>
+        </a>
+        <a href="auth.html" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span class="font-body text-label-md">Đăng nhập</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 lg:px-10 py-8 flex flex-col gap-12">
+    <!-- Brand Story -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 flex flex-col gap-5">
+        <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-primary self-start font-body text-label-sm">Câu chuyện thương hiệu</span>
+        <h1 class="font-headline text-display-md text-light-on-surface text-balance">Mang trải nghiệm Matcha Nhật Bản tươi mới vào nhịp sống trẻ</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+          Ra đời từ niềm đam mê trà đạo Uji và tinh thần sáng tạo không giới hạn, <strong>Matcha Lab</strong> biến mỗi ly trà xanh thành một phòng thí nghiệm hương vị đầy niềm vui — nơi bạn tự do phối nguyên liệu tự nhiên theo đúng gu của mình.
+        </p>
+      </div>
+      <div class="lg:col-span-6">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaT9P2-JxNpyf4i1ehCg0vsWpoHYlTd0KB9VN3PrUgsIuLPbFw4ioLCoa6RyT-rGthA6Bf_Cg49YppJecDeMIE6y9N1X5G2UbhNET-jmNh7ION_FbL0FZwsI9aHqlmZrWPm45moZDdXZYr-ksQ8qrHE6GtXun9NC8uV34H_V43YpYhT70a8uSHlnTU17lT2TCKcc9URT9S5GI5ZJhMnQPYQS-Aohqj9E69AvPDDNelIIvMMPeyaCL73c0NZSQ" alt="Không gian Matcha Lab" class="w-full h-96 object-cover rounded-xl border border-light-outline-variant/60">
+      </div>
+    </section>
+
+    <!-- Ingredient Origin -->
+    <section class="bg-light-surface-container-low rounded-xl p-8 lg:p-10 border border-light-outline-variant/60 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz3nzMPzoKEfQ2IXoRQ3aJVkY37VvVU0H5_O5egmlkfYzXas8gdt4tbchM1Mfi6rKkl_D1HOPgMU9yETyWx5Di8M_eCqnU-QZef_V-pEwbbw0mMVpHx2dXcReKxGN4dkM0OMYaFTkcGvxoWD8yiGBUVku6r7fL-bmLTHuhcD5d_O81MAzmT9IkwdP1_8INUR3gJS0Qt63TGf1tQDtXmvVIP_wU2z-Lx0smHNDNGo20ieGGY5KfuHKNEWk" alt="Vùng nguyên liệu Uji Nhật Bản" class="w-full h-72 object-cover rounded-xl">
+      </div>
+      <div class="lg:col-span-7 flex flex-col gap-4">
+        <h2 class="font-headline text-headline-lg text-light-on-surface">Nguồn gốc nguyên liệu chuẩn Uji &amp; An toàn thực phẩm</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant">
+          100% bột Matcha tại Matcha Lab được nhập khẩu chính ngạch từ các nông trại hữu cơ tại Uji (Kyoto, Nhật Bản), bảo quản lạnh chuyên sâu để giữ trọn màu xanh ngọc bích và hàm lượng chất chống oxy hóa EGCG.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+          <div class="bg-light-surface-container-lowest rounded-lg p-4 border border-light-outline-variant/50">
+            <p class="font-headline text-title-md text-light-primary">Chứng nhận JAS &amp; ISO 22000</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Kiểm định dư lượng thuốc bảo vệ thực vật bằng 0.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg p-4 border border-light-outline-variant/50">
+            <p class="font-headline text-title-md text-light-primary">Sữa hạt &amp; Trái cây tươi mỗi ngày</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Không hương liệu tổng hợp, không chất bảo quản.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values & Green Commitment -->
+    <section class="flex flex-col gap-6">
+      <h2 class="font-headline text-headline-lg text-light-on-surface">Giá trị cốt lõi &amp; Cam kết xanh</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-light-surface-container-lowest rounded-xl p-6 border border-light-outline-variant/60 flex flex-col gap-3">
+          <span class="material-symbols-outlined text-headline-lg text-light-secondary">recycling</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface">100% Ly giấy &amp; Ống hút bã mía</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">Phân hủy sinh học hoàn toàn trong tự nhiên, giảm thiểu rác thải nhựa dùng một lần.</p>
+        </article>
+        <article class="bg-light-surface-container-lowest rounded-xl p-6 border border-light-outline-variant/60 flex flex-col gap-3">
+          <span class="material-symbols-outlined text-headline-lg text-light-secondary">eco</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface">Ưu đãi mang ly cá nhân</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">Giảm ngay 5.000đ cho mỗi ly nước khi khách hàng mang theo bình giữ nhiệt hoặc ly cá nhân.</p>
+        </article>
+        <article class="bg-light-surface-container-lowest rounded-xl p-6 border border-light-outline-variant/60 flex flex-col gap-3">
+          <span class="material-symbols-outlined text-headline-lg text-light-secondary">volunteer_activism</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface">Minh bạch dinh dưỡng</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">Công khai lượng calo ước tính và cho phép tùy chỉnh mức đường từ 0% đến 100%.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-primary-container text-light-on-primary mt-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqMfBBMCYbVAJvyU0dny20IfusX2_TJDfiltYNQA2GUX04m22c9kfanS1VecXfz70NkdsXH8DOos9ONqcIB2SuZNKjm_svlg-C37eq8jPW3nLJRtWb83dnfXPjS26QYbHUzR9Tw1E8VrTz6fc5nKp03Idgjs6W1S61bsHELrb4jcY_HKJd2w8Qu5_XoAgmmbzW84M8dz8Vhu6y3zTHWHFwbsLs_4HuC0nbBUT39MQnCJH3Ighp59vbJdbg" alt="Matcha Lab" class="w-12 h-12 rounded-full object-cover bg-cream-canvas">
+          <div>
+            <p class="font-headline text-title-lg text-light-on-primary">MATCHA LAB</p>
+            <p class="font-body text-label-sm text-light-secondary-container">FRESH. FUN. BUBBLES</p>
+          </div>
+        </div>
+        <p class="font-body text-body-sm text-light-on-primary/80">28 Lê Lợi, P. Vĩnh Ninh, TP. Huế<br>Hotline: 1900 6868 • hello@matchalab.vn</p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-headline text-title-md text-light-on-primary">Khám phá</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/80">
+          <li><a href="menu.html">Thực đơn đồ uống</a></li>
+          <li><a href="customize-matcha.html">Tự phối ly Matcha</a></li>
+          <li><a href="promotions.html">Khuyến mãi &amp; Sự kiện</a></li>
+          <li><a href="stores.html">Hệ thống cửa hàng</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-headline text-title-md text-light-on-primary">Chính sách &amp; Hỗ trợ</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/80">
+          <li><a href="contact.html">Liên hệ &amp; FAQ</a></li>
+          <li><a href="policy.html">Điều khoản sử dụng</a></li>
+          <li><a href="policy.html">Chính sách bảo mật</a></li>
+          <li><a href="policy.html">Chính sách đổi trả F&amp;B</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h3 class="font-headline text-title-md text-light-on-primary">Nhận ưu đãi mỗi tuần</h3>
+        <div class="flex flex-col items-start gap-3 pt-2">
+          <div class="flex items-center gap-3 text-body-sm text-light-on-primary/90">
+            <a href="#tiktok">TikTok</a><span>•</span><a href="#instagram">Instagram</a><span>•</span><a href="#facebook">Facebook</a>
+          </div>
+          <span class="px-3 py-1 rounded-sm border border-light-on-primary/40 font-body text-label-sm text-light-on-primary/90 shrink-0">Đã thông báo Bộ Công Thương</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

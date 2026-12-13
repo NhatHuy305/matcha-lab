@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ &amp; Hỗ trợ khách hàng — Matcha Lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matcha-bright': '#8AB84B',
+        'cream-canvas': '#F4EAD2',
+        'success': '#2E6F40',
+        'warning': '#B45309',
+        'light-primary': '#0D2C18',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24422C',
+        'light-on-primary-container': '#8DAE92',
+        'light-secondary': '#426900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BEEF7B',
+        'light-on-secondary-container': '#456E00',
+        'light-tertiary': '#3E1E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5D3000',
+        'light-on-tertiary-container': '#E29450',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1F1B11',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E2D9C9',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF3E2',
+        'light-surface-container': '#F6EDDC',
+        'light-surface-container-high': '#F0E7D7',
+        'light-surface-container-highest': '#EBE1D1',
+        'light-on-surface': '#1F1B11',
+        'light-surface-variant': '#DEE4DB',
+        'light-on-surface-variant': '#424842',
+        'light-outline': '#727971',
+        'light-outline-variant': '#C2C8C0',
+        'light-inverse-surface': '#353025',
+        'light-inverse-on-surface': '#F9F0DF',
+        'light-inverse-primary': '#ADCFB1',
+        'dark-primary': '#ADCFB1',
+        'dark-on-primary': '#183621',
+        'dark-primary-container': '#24422C',
+        'dark-on-primary-container': '#8DAE92',
+        'dark-secondary': '#A5D564',
+        'dark-on-secondary': '#203600',
+        'dark-secondary-container': '#466E00',
+        'dark-on-secondary-container': '#BEF07B',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2700',
+        'dark-tertiary-container': '#5D3000',
+        'dark-on-tertiary-container': '#E29450',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130A',
+        'dark-on-background': '#EBE1D1',
+        'dark-surface': '#17130A',
+        'dark-surface-dim': '#17130A',
+        'dark-surface-bright': '#3E392D',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B11',
+        'dark-surface-container': '#231F15',
+        'dark-surface-container-high': '#2E2A1F',
+        'dark-surface-container-highest': '#393429',
+        'dark-on-surface': '#EBE1D1',
+        'dark-surface-variant': '#424842',
+        'dark-on-surface-variant': '#C2C8C0',
+        'dark-outline': '#8C928B',
+        'dark-outline-variant': '#424842',
+        'dark-inverse-surface': '#EBE1D1',
+        'dark-inverse-on-surface': '#353025',
+        'dark-inverse-primary': '#46654D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Quicksand:wght@600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Top Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="../assets/images/screen2.png" alt="Matcha Lab Logo" class="w-10 h-10 rounded-lg object-cover">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-primary leading-tight">MATCHA LAB</span>
+          <span class="font-body text-label-sm text-light-secondary tracking-wide">FRESH. FUN. BUBBLES</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden xl:flex items-center gap-4">
+        <a href="index.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Trang chủ</a>
+        <a href="menu.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Thực đơn</a>
+        <a href="customize-matcha.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Tự pha Matcha</a>
+        <a href="promotions.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Khuyến mãi</a>
+        <a href="stores.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Cửa hàng</a>
+        <a href="blog.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Blog</a>
+        <a href="about.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0">Về chúng tôi</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="cart.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm flex items-center justify-center tabular-nums">2</span>
+        </a>
+        <a href="auth.html" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span class="font-body text-label-md">Đăng nhập</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 lg:px-10 py-8 flex flex-col gap-10">
+    <div>
+      <h1 class="font-headline text-display-md text-light-on-surface">Liên hệ &amp; Hỗ trợ khách hàng</h1>
+      <p class="font-body text-body-md text-light-on-surface-variant">Giải đáp thắc mắc nhanh chóng hoặc gửi góp ý trực tiếp cho đội ngũ Matcha Lab</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: FAQ Accordion + Headquarters -->
+      <div class="lg:col-span-6 flex flex-col gap-6">
+        <section class="flex flex-col gap-3">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Câu hỏi thường gặp (FAQ)</h2>
+
+          <details open class="bg-light-surface-container-lowest rounded-xl p-5 border border-light-outline-variant/60">
+            <summary class="font-body text-title-md text-light-on-surface cursor-pointer">Thời gian giao hàng dự kiến là bao lâu?</summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-3">Đơn hàng nội thành thường được giao trong 25–35 phút kể từ khi xác nhận. Bạn có thể theo dõi lộ trình tài xế trực tiếp tại mục Theo dõi đơn hàng.</p>
+          </details>
+
+          <details class="bg-light-surface-container-lowest rounded-xl p-5 border border-light-outline-variant/60">
+            <summary class="font-body text-title-md text-light-on-surface cursor-pointer">Nếu đồ uống bị đổ hoặc sai món khi nhận thì xử lý thế nào?</summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-3">Vui lòng chụp ảnh ly nước trong vòng 30 phút sau khi nhận và gửi qua Hotline 1900 6868 hoặc biểu mẫu bên cạnh. Matcha Lab sẽ pha lại và giao bù miễn phí 100%.</p>
+          </details>
+
+          <details class="bg-light-surface-container-lowest rounded-xl p-5 border border-light-outline-variant/60">
+            <summary class="font-body text-title-md text-light-on-surface cursor-pointer">Làm sao để tích điểm thành viên khi mua tại quầy?</summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-3">Bạn chỉ cần mở mục Hồ sơ cá nhân &amp; Tích điểm và đưa mã vạch thành viên cho thu ngân quét trước khi thanh toán. Mỗi 10.000đ tương ứng 10 điểm.</p>
+          </details>
+        </section>
+
+        <!-- Headquarters & Hotline -->
+        <section class="bg-light-primary-container text-light-on-primary rounded-xl p-6 flex flex-col gap-3">
+          <h2 class="font-headline text-title-lg text-light-secondary-container">Trụ sở chính &amp; Tổng đài CSKH</h2>
+          <p class="font-body text-body-md">Tầng 4, Tòa nhà Matcha Lab, 28 Lê Lợi, P. Vĩnh Ninh, TP. Huế</p>
+          <p class="font-mono text-body-md">Hotline: 1900 6868 (07:30 – 22:30)</p>
+          <p class="font-body text-body-md">Email: cskh@matchalab.vn</p>
+        </section>
+      </div>
+
+      <!-- Right: Feedback / Complaint Form -->
+      <section class="lg:col-span-6 bg-light-surface-container-lowest rounded-xl p-6 lg:p-8 border border-light-outline-variant/60 flex flex-col gap-5">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Gửi phản hồi / Yêu cầu hỗ trợ</h2>
+        <form onsubmit="event.preventDefault(); document.getElementById('form-sent').classList.remove('hidden');" class="flex flex-col gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Chủ đề hỗ trợ</span>
+            <select class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+              <option>Góp ý dịch vụ &amp; đồ uống</option>
+              <option>Khiếu nại đơn hàng</option>
+              <option>Hợp tác nhượng quyền thương hiệu</option>
+            </select>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md">Họ và tên</span>
+              <input type="text" required placeholder="Nhập họ tên..." class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md">Số điện thoại / Email</span>
+              <input type="text" required placeholder="0908..." class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+            </label>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Nội dung cần hỗ trợ</span>
+            <textarea rows="4" required placeholder="Mô tả chi tiết mã đơn hàng hoặc nội dung góp ý của bạn..." class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md"></textarea>
+          </label>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors">Gửi yêu cầu hỗ trợ</button>
+          <p id="form-sent" class="hidden font-body text-label-md text-success text-center">Đã tiếp nhận yêu cầu! Đội ngũ CSKH sẽ phản hồi trong 15 phút.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-primary-container text-light-on-primary mt-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqMfBBMCYbVAJvyU0dny20IfusX2_TJDfiltYNQA2GUX04m22c9kfanS1VecXfz70NkdsXH8DOos9ONqcIB2SuZNKjm_svlg-C37eq8jPW3nLJRtWb83dnfXPjS26QYbHUzR9Tw1E8VrTz6fc5nKp03Idgjs6W1S61bsHELrb4jcY_HKJd2w8Qu5_XoAgmmbzW84M8dz8Vhu6y3zTHWHFwbsLs_4HuC0nbBUT39MQnCJH3Ighp59vbJdbg" alt="Matcha Lab" class="w-12 h-12 rounded-full object-cover bg-cream-canvas">
+          <div>
+            <p class="font-headline text-title-lg text-light-on-primary">MATCHA LAB</p>
+            <p class="font-body text-label-sm text-light-secondary-container">FRESH. FUN. BUBBLES</p>
+          </div>
+        </div>
+        <p class="font-body text-body-sm text-light-on-primary/80">28 Lê Lợi, P. Vĩnh Ninh, TP. Huế<br>Hotline: 1900 6868 • hello@matchalab.vn</p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-headline text-title-md text-light-on-primary">Khám phá</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/80">
+          <li><a href="menu.html">Thực đơn đồ uống</a></li>
+          <li><a href="customize-matcha.html">Tự phối ly Matcha</a></li>
+          <li><a href="promotions.html">Khuyến mãi &amp; Sự kiện</a></li>
+          <li><a href="stores.html">Hệ thống cửa hàng</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-headline text-title-md text-light-on-primary">Chính sách &amp; Hỗ trợ</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/80">
+          <li><a href="contact.html">Liên hệ &amp; FAQ</a></li>
+          <li><a href="policy.html">Điều khoản sử dụng</a></li>
+          <li><a href="policy.html">Chính sách bảo mật</a></li>
+          <li><a href="policy.html">Chính sách đổi trả F&amp;B</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h3 class="font-headline text-title-md text-light-on-primary">Nhận ưu đãi mỗi tuần</h3>
+        <div class="flex flex-col items-start gap-3 pt-2">
+          <div class="flex items-center gap-3 text-body-sm text-light-on-primary/90">
+            <a href="#tiktok">TikTok</a><span>•</span><a href="#instagram">Instagram</a><span>•</span><a href="#facebook">Facebook</a>
+          </div>
+          <span class="px-3 py-1 rounded-sm border border-light-on-primary/40 font-body text-label-sm text-light-on-primary/90 shrink-0">Đã thông báo Bộ Công Thương</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

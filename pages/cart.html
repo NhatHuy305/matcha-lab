@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng — Matcha Lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matcha-bright': '#8AB84B',
+        'cream-canvas': '#F4EAD2',
+        'success': '#2E6F40',
+        'warning': '#B45309',
+        'light-primary': '#0D2C18',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24422C',
+        'light-on-primary-container': '#8DAE92',
+        'light-secondary': '#426900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BEEF7B',
+        'light-on-secondary-container': '#456E00',
+        'light-tertiary': '#3E1E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5D3000',
+        'light-on-tertiary-container': '#E29450',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1F1B11',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E2D9C9',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF3E2',
+        'light-surface-container': '#F6EDDC',
+        'light-surface-container-high': '#F0E7D7',
+        'light-surface-container-highest': '#EBE1D1',
+        'light-on-surface': '#1F1B11',
+        'light-surface-variant': '#DEE4DB',
+        'light-on-surface-variant': '#424842',
+        'light-outline': '#727971',
+        'light-outline-variant': '#C2C8C0',
+        'light-inverse-surface': '#353025',
+        'light-inverse-on-surface': '#F9F0DF',
+        'light-inverse-primary': '#ADCFB1',
+        'dark-primary': '#ADCFB1',
+        'dark-on-primary': '#183621',
+        'dark-primary-container': '#24422C',
+        'dark-on-primary-container': '#8DAE92',
+        'dark-secondary': '#A5D564',
+        'dark-on-secondary': '#203600',
+        'dark-secondary-container': '#466E00',
+        'dark-on-secondary-container': '#BEF07B',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2700',
+        'dark-tertiary-container': '#5D3000',
+        'dark-on-tertiary-container': '#E29450',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130A',
+        'dark-on-background': '#EBE1D1',
+        'dark-surface': '#17130A',
+        'dark-surface-dim': '#17130A',
+        'dark-surface-bright': '#3E392D',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B11',
+        'dark-surface-container': '#231F15',
+        'dark-surface-container-high': '#2E2A1F',
+        'dark-surface-container-highest': '#393429',
+        'dark-on-surface': '#EBE1D1',
+        'dark-surface-variant': '#424842',
+        'dark-on-surface-variant': '#C2C8C0',
+        'dark-outline': '#8C928B',
+        'dark-outline-variant': '#424842',
+        'dark-inverse-surface': '#EBE1D1',
+        'dark-inverse-on-surface': '#353025',
+        'dark-inverse-primary': '#46654D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Quicksand:wght@600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Top Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="../assets/images/screen2.png" alt="Matcha Lab Logo" class="w-10 h-10 rounded-lg object-cover">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-primary leading-tight" data-design-text-token="title-lg">MATCHA LAB</span>
+          <span class="font-body text-label-sm text-light-secondary tracking-wide" data-design-text-token="label-sm">FRESH. FUN. BUBBLES</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden xl:flex items-center gap-4">
+        <a href="index.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Trang chủ</a>
+        <a href="menu.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Thực đơn</a>
+        <a href="customize-matcha.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Tự pha Matcha</a>
+        <a href="promotions.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Khuyến mãi</a>
+        <a href="stores.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Cửa hàng</a>
+        <a href="blog.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Blog</a>
+        <a href="about.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary py-1 shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">Về chúng tôi</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <div class="hidden md:flex items-center relative">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Tìm món..." aria-label="Tìm kiếm nhanh" class="w-36 pl-9 pr-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant/70">
+        </div>
+
+        <a href="cart.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span id="header-cart-count" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">3</span>
+        </a>
+
+        <a href="auth.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">Đăng nhập</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 lg:px-10 py-8 flex flex-col gap-8">
+    <!-- Breadcrumb & Title -->
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div class="flex flex-col gap-2">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-light-on-surface-variant">
+          <a href="index.html" class="hover:text-light-primary">Trang chủ</a>
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+          <span class="text-light-primary font-semibold">Giỏ hàng của bạn</span>
+        </nav>
+        <h1 class="font-headline text-display-md text-light-on-surface" data-design-text-token="display-md">Giỏ hàng</h1>
+      </div>
+
+      <!-- Group Order Trigger -->
+      <button type="button" onclick="toggleGroupOrder()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-light-secondary-container text-light-primary hover:bg-matcha-bright transition-colors self-start">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">group_add</span>
+        <span class="font-body text-label-lg" data-design-text-token="label-lg">Đặt đơn nhóm (Mời bạn bè)</span>
+      </button>
+    </div>
+
+    <!-- Group Order Share Panel (Hidden by default, toggles on click) -->
+    <div id="group-order-panel" class="hidden bg-light-secondary-container/50 rounded-xl p-5 border border-light-secondary/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">share</span>
+        <div>
+          <p class="font-body text-title-md text-light-primary" data-design-text-token="title-md">Link giỏ hàng chung đã sẵn sàng!</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Gửi link này cho bạn bè để mọi người tự chọn món vào chung 1 đơn (Freeship từ 5 ly).</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <input type="text" readonly value="https://matchalab.vn/group/ML-8829" aria-label="Link đơn nhóm" class="flex-1 sm:w-64 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-sm text-light-on-surface">
+        <button type="button" onclick="this.textContent='Đã chép!'" class="px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md shrink-0">Sao chép</button>
+      </div>
+    </div>
+
+    <!-- 12-Col Grid: Cart Items + Summary -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Cart Item List + Vouchers -->
+      <div class="lg:col-span-8 flex flex-col gap-6">
+        <div id="cart-items-list" class="flex flex-col gap-4">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Voucher Area -->
+        <section class="bg-light-surface-container-lowest rounded-xl p-6 border border-light-outline-variant/60 flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Mã giảm giá (Voucher)</h2>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <input id="voucher-input" type="text" placeholder="Nhập mã khuyến mãi (VD: MATCHA30)..." aria-label="Mã khuyến mãi" class="flex-1 px-4 py-3 rounded-full bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <button type="button" onclick="applyVoucherInput()" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors">Áp dụng</button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            <button type="button" onclick="selectVoucher('MATCHA30', 30000)" class="p-4 rounded-xl border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary text-left flex items-center justify-between gap-3 transition-colors">
+              <div>
+                <p class="font-mono text-label-lg text-light-primary" data-design-text-token="label-lg">MATCHA30</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Giảm 30.000đ cho đơn từ 120.000đ</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-primary font-body text-label-sm shrink-0">Dùng ngay</span>
+            </button>
+            <button type="button" onclick="selectVoucher('FREESHIP', 15000)" class="p-4 rounded-xl border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary text-left flex items-center justify-between gap-3 transition-colors">
+              <div>
+                <p class="font-mono text-label-lg text-light-primary" data-design-text-token="label-lg">FREESHIP</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Miễn phí giao hàng tối đa 15.000đ</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-primary font-body text-label-sm shrink-0">Dùng ngay</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right: Order Summary -->
+      <aside class="lg:col-span-4 bg-light-surface-container-lowest rounded-xl p-6 border border-light-outline-variant/60 flex flex-col gap-5 sticky top-28">
+        <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Tóm tắt đơn hàng</h2>
+
+        <div class="flex flex-col gap-3 pb-4 border-b border-light-outline-variant/50 font-body text-body-md">
+          <div class="flex items-center justify-between">
+            <span class="text-light-on-surface-variant">Tạm tính (<span id="sum-count">3</span> món)</span>
+            <span id="sum-subtotal" class="font-mono text-light-on-surface tabular-nums">197.000đ</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-light-on-surface-variant">Phí giao hàng dự kiến</span>
+            <span id="sum-ship" class="font-mono text-light-on-surface tabular-nums">15.000đ</span>
+          </div>
+          <div class="flex items-center justify-between text-success">
+            <span>Giảm giá (<span id="active-voucher-label">Chưa áp dụng</span>)</span>
+            <span id="sum-discount" class="font-mono tabular-nums">-0đ</span>
+          </div>
+        </div>
+
+        <div class="flex items-baseline justify-between">
+          <span class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tổng cộng</span>
+          <span id="sum-total" class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">212.000đ</span>
+        </div>
+
+        <a href="checkout.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors" data-design-text-token="label-lg">
+          <span>Tiến hành thanh toán</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+
+        <a href="menu.html" class="w-full inline-flex items-center justify-center px-6 py-2.5 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-body text-label-md transition-colors" data-design-text-token="label-md">
+          Chọn thêm món khác
+        </a>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-primary-container text-light-on-primary mt-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqMfBBMCYbVAJvyU0dny20IfusX2_TJDfiltYNQA2GUX04m22c9kfanS1VecXfz70NkdsXH8DOos9ONqcIB2SuZNKjm_svlg-C37eq8jPW3nLJRtWb83dnfXPjS26QYbHUzR9Tw1E8VrTz6fc5nKp03Idgjs6W1S61bsHELrb4jcY_HKJd2w8Qu5_XoAgmmbzW84M8dz8Vhu6y3zTHWHFwbsLs_4HuC0nbBUT39MQnCJH3Ighp59vbJdbg" alt="Matcha Lab" class="w-12 h-12 rounded-full object-cover bg-cream-canvas">
+          <div>
+            <p class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">MATCHA LAB</p>
+            <p class="font-body text-label-sm text-light-secondary-container" data-design-text-token="label-sm">FRESH. FUN. BUBBLES</p>
+          </div>
+        </div>
+        <p class="font-body text-body-sm text-light-on-primary/80" data-design-text-token="body-sm">
+          28 Lê Lợi, P. Vĩnh Ninh, TP. Huế<br>
+          Hotline: 1900 6868 • hello@matchalab.vn
+        </p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Khám phá</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/80">
+          <li><a href="menu.html" class="hover:text-light-secondary-container">Thực đơn đồ uống</a></li>
+          <li><a href="customize-matcha.html" class="hover:text-light-secondary-container">Tự phối ly Matcha</a></li>
+          <li><a href="promotions.html" class="hover:text-light-secondary-container">Khuyến mãi &amp; Sự kiện</a></li>
+          <li><a href="stores.html" class="hover:text-light-secondary-container">Hệ thống cửa hàng</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Chính sách &amp; Hỗ trợ</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/80">
+          <li><a href="contact.html" class="hover:text-light-secondary-container">Liên hệ &amp; FAQ</a></li>
+          <li><a href="policy.html" class="hover:text-light-secondary-container">Điều khoản sử dụng</a></li>
+          <li><a href="policy.html" class="hover:text-light-secondary-container">Chính sách bảo mật</a></li>
+          <li><a href="policy.html" class="hover:text-light-secondary-container">Chính sách đổi trả F&amp;B</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Nhận ưu đãi mỗi tuần</h3>
+        <form onsubmit="event.preventDefault();" class="flex items-center gap-2">
+          <input type="email" placeholder="Email của bạn..." aria-label="Email nhận bản tin" class="w-full px-4 py-2.5 rounded-full bg-light-on-primary/10 border border-light-on-primary/30 text-body-sm text-light-on-primary placeholder:text-light-on-primary/60">
+          <button type="submit" class="px-4 py-2.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md shrink-0">Gửi</button>
+        </form>
+        <div class="flex flex-col items-start gap-3 pt-2">
+          <div class="flex items-center gap-3 text-body-sm text-light-on-primary/90">
+            <a href="#tiktok">TikTok</a><span>•</span><a href="#instagram">Instagram</a><span>•</span><a href="#facebook">Facebook</a>
+          </div>
+          <span class="px-3 py-1 rounded-sm border border-light-on-primary/40 font-body text-label-sm text-light-on-primary/90 shrink-0" data-design-text-token="label-sm">Đã thông báo Bộ Công Thương</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="7aee7ca656a7839b===../../images/drink_matcha_latte.jpg|||3b2f47c3b5a1f020===../../images/drink_strawberry_matcha.jpg|||50cd3b057750b30a===../../images/pastry_croissant.jpg">
+    let cart = [
+      { id: 1, name: "Uji Matcha Oat Latte", options: "Size L, 50% đường, Sữa yến mạch Oatside, Trân châu trắng", price: 77000, qty: 1, img: "https://lh3.googleusercontent.com/aida/ALJJyrAO1cSH3YcsKUKRL869fSBfYm06pk5EDYZotkcjRGg6Wu9O15RmijCCHPfRErNjYLD_L8TTmgevWC4jh2EhgqsL_zqyZzWRL-JbkDdS3-Bb76nFcARFVapNE4lb0xOSJZW9qdiubbUMTuYQnxzFhloS311tWvg9eP1guM7xI7Pfj5_uvA6zlw2tPo5NU7jdSOocyNzvjQrF7vzM3xns8MVhgSG6vyRfGLT3Zs9QwXCTH5hkUySDHe_19mhBX7s" },
+      { id: 2, name: "Ly Matcha của Minh (Tự phối)", options: "Mứt dâu tằm, Sữa yến mạch, Matcha Ceremonial, Trân châu trắng", price: 81000, qty: 1, img: "https://lh3.googleusercontent.com/aida/ALJJyrCFhINEnukR1OVbmcWO4H_pAegEnw-QnlXNsHOQ0rLh9leUVdzagI4JZ_US5mLcmfRMNfLgUIeLMRPsvEKTqfOB3xllVWRaNfCFd8KwN_7CMatS3jQtXSHTZuA6pNpflsdWxedbRZcGt5xD4Dp72iZrAp2Cv4E6bMvh_MS8zme1t_sKB7WoNwfJlq6JKgGK3Ky-HnObaNEN5_Vq90k_Wbn2EP5aM5kl59D9ZPC2EHhTisc_NJtxYnRExWIAMDVTZ4L08Q" },
+      { id: 3, name: "Croissant Kem Matcha", options: "Bánh nướng giòn, Hâm nóng", price: 48000, qty: 1, img: "https://lh3.googleusercontent.com/aida/ALJJyrBQFnCLc7xw7fD2DMPvNKUoeZi7uOTfzlxBaZZWG2tqIGcMxNPIdxJxloHSgBIuhtoTzOeS9S0c1l0J6EKYWeGKoFIvvoVpUz_jOwlORU-WSbtBIcCHxMETQfdk5YX9jC7yu3M8Ia7RbhsTMkyblTCO-9tx5DeyKfhaAz38G1u5igJ8ojL2Vdy8byy6Njbe9D6fnL0TTMdaRwBuyJnhYtN5xy9H2gtettkSGe7JfGWR_PkPSY051bUr0Iww" }
+    ];
+    let discountAmount = 0;
+    let discountCode = "Chưa áp dụng";
+
+    function toggleGroupOrder() {
+      document.getElementById('group-order-panel').classList.toggle('hidden');
+    }
+
+    function updateQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty = Math.max(1, item.qty + delta);
+      renderCart();
+    }
+
+    function removeItem(id) {
+      cart = cart.filter(i => i.id !== id);
+      renderCart();
+    }
+
+    function selectVoucher(code, amount) {
+      discountCode = code;
+      discountAmount = amount;
+      document.getElementById('voucher-input').value = code;
+      renderCart();
+    }
+
+    function applyVoucherInput() {
+      const val = document.getElementById('voucher-input').value.trim().toUpperCase();
+      if (val === 'MATCHA30') selectVoucher('MATCHA30', 30000);
+      else if (val === 'FREESHIP') selectVoucher('FREESHIP', 15000);
+      else if (val) selectVoucher(val, 20000);
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cart-items-list');
+      if (cart.length === 0) {
+        container.innerHTML = `<div class="bg-light-surface-container-lowest rounded-xl p-10 border border-light-outline-variant/60 text-center flex flex-col items-center gap-3"><span class="material-symbols-outlined text-display-md text-light-on-surface-variant">shopping_bag</span><p class="font-body text-title-md">Giỏ hàng của bạn đang trống</p><a href="menu.html" class="px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Khám phá thực đơn</a></div>`;
+      } else {
+        container.innerHTML = cart.map(item => `
+          <article class="bg-light-surface-container-lowest rounded-xl p-4 sm:p-5 border border-light-outline-variant/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <img src="${item.img}" alt="${item.name}" class="w-20 h-20 rounded-lg object-cover shrink-0 bg-light-surface-container">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">${item.name}</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">${item.options}</p>
+                <div class="flex items-center gap-4 pt-1">
+                  <a href="product-detail.html" class="font-body text-label-md text-light-primary hover:underline">Sửa tùy chọn</a>
+                  <button type="button" onclick="removeItem(${item.id})" class="font-body text-label-md text-light-error hover:underline">Xóa món</button>
+                </div>
+              </div>
+            </div>
+            <div class="flex sm:flex-col items-center sm:items-end justify-between w-full sm:w-auto gap-3">
+              <span class="font-mono text-mono-md text-light-primary tabular-nums">${(item.price * item.qty).toLocaleString('vi-VN')}đ</span>
+              <div class="inline-flex items-center border border-light-outline-variant rounded-full px-2 py-1 gap-3">
+                <button type="button" onclick="updateQty(${item.id}, -1)" aria-label="Giảm" class="w-7 h-7 rounded-full hover:bg-light-surface-container font-mono">−</button>
+                <span class="font-mono text-label-md tabular-nums">${item.qty}</span>
+                <button type="button" onclick="updateQty(${item.id}, 1)" aria-label="Tăng" class="w-7 h-7 rounded-full hover:bg-light-surface-container font-mono">+</button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const ship = count > 0 ? 15000 : 0;
+      const total = Math.max(0, subtotal + ship - discountAmount);
+
+      document.getElementById('header-cart-count').textContent = count;
+      document.getElementById('sum-count').textContent = count;
+      document.getElementById('sum-subtotal').textContent = subtotal.toLocaleString('vi-VN') + 'đ';
+      document.getElementById('sum-ship').textContent = ship.toLocaleString('vi-VN') + 'đ';
+      document.getElementById('active-voucher-label').textContent = discountCode;
+      document.getElementById('sum-discount').textContent = '-' + discountAmount.toLocaleString('vi-VN') + 'đ';
+      document.getElementById('sum-total').textContent = total.toLocaleString('vi-VN') + 'đ';
+    }
+
+    renderCart();
+  </script>
+
+
+</body></html>

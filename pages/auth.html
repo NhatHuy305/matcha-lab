@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập &amp; Đăng ký — Matcha Lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matcha-bright': '#8AB84B',
+        'cream-canvas': '#F4EAD2',
+        'success': '#2E6F40',
+        'warning': '#B45309',
+        'light-primary': '#0D2C18',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24422C',
+        'light-on-primary-container': '#8DAE92',
+        'light-secondary': '#426900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BEEF7B',
+        'light-on-secondary-container': '#456E00',
+        'light-tertiary': '#3E1E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5D3000',
+        'light-on-tertiary-container': '#E29450',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1F1B11',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E2D9C9',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF3E2',
+        'light-surface-container': '#F6EDDC',
+        'light-surface-container-high': '#F0E7D7',
+        'light-surface-container-highest': '#EBE1D1',
+        'light-on-surface': '#1F1B11',
+        'light-surface-variant': '#DEE4DB',
+        'light-on-surface-variant': '#424842',
+        'light-outline': '#727971',
+        'light-outline-variant': '#C2C8C0',
+        'light-inverse-surface': '#353025',
+        'light-inverse-on-surface': '#F9F0DF',
+        'light-inverse-primary': '#ADCFB1',
+        'dark-primary': '#ADCFB1',
+        'dark-on-primary': '#183621',
+        'dark-primary-container': '#24422C',
+        'dark-on-primary-container': '#8DAE92',
+        'dark-secondary': '#A5D564',
+        'dark-on-secondary': '#203600',
+        'dark-secondary-container': '#466E00',
+        'dark-on-secondary-container': '#BEF07B',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2700',
+        'dark-tertiary-container': '#5D3000',
+        'dark-on-tertiary-container': '#E29450',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130A',
+        'dark-on-background': '#EBE1D1',
+        'dark-surface': '#17130A',
+        'dark-surface-dim': '#17130A',
+        'dark-surface-bright': '#3E392D',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B11',
+        'dark-surface-container': '#231F15',
+        'dark-surface-container-high': '#2E2A1F',
+        'dark-surface-container-highest': '#393429',
+        'dark-on-surface': '#EBE1D1',
+        'dark-surface-variant': '#424842',
+        'dark-on-surface-variant': '#C2C8C0',
+        'dark-outline': '#8C928B',
+        'dark-outline-variant': '#424842',
+        'dark-inverse-surface': '#EBE1D1',
+        'dark-inverse-on-surface': '#353025',
+        'dark-inverse-primary': '#46654D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Quicksand:wght@600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Minimal Auth Header -->
+  <header class="max-w-7xl w-full mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="../assets/images/screen2.png" alt="Matcha Lab Logo" class="w-10 h-10 rounded-lg object-cover">
+      <div class="flex flex-col">
+        <span class="font-headline text-title-lg text-light-primary leading-tight">MATCHA LAB</span>
+        <span class="font-body text-label-sm text-light-secondary">FRESH. FUN. BUBBLES</span>
+      </div>
+    </a>
+    <a href="index.html" class="inline-flex items-center gap-1.5 font-body text-label-lg text-light-primary hover:underline">
+      <span class="material-symbols-outlined text-title-md">arrow_back</span>
+      <span>Về trang chủ</span>
+    </a>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-6 lg:px-10 py-8 flex items-center">
+    <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 overflow-hidden shadow-sm">
+
+      <!-- Left: Auth Forms -->
+      <div class="lg:col-span-6 p-8 lg:p-12 flex flex-col justify-center gap-6">
+        <!-- Tabs -->
+        <div class="flex items-center gap-2 p-1.5 rounded-full bg-light-surface-container-low self-start">
+          <button type="button" id="tab-login" onclick="switchAuth('login')" class="px-6 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors">Đăng nhập</button>
+          <button type="button" id="tab-register" onclick="switchAuth('register')" class="px-6 py-2 rounded-full text-light-on-surface-variant hover:text-light-primary font-body text-label-lg transition-colors">Đăng ký</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="form-login" onsubmit="event.preventDefault(); window.location.href='profile.html';" class="flex flex-col gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Chào mừng bạn trở lại!</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Đăng nhập để tích điểm đổi quà và đặt món nhanh hơn.</p>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Email hoặc Số điện thoại</span>
+            <input type="text" required placeholder="minhanh@gmail.com hoặc 0908..." class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Mật khẩu</span>
+            <input type="password" required placeholder="Nhập mật khẩu..." class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+          </label>
+
+          <div class="flex items-center justify-between text-body-sm">
+            <label class="inline-flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+              <span>Ghi nhớ đăng nhập</span>
+            </label>
+            <button type="button" onclick="switchAuth('forgot')" class="text-light-primary font-semibold hover:underline">Quên mật khẩu?</button>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors">Đăng nhập</button>
+
+          <div class="flex items-center gap-3 py-2">
+            <div class="flex-1 h-px bg-light-outline-variant/60"></div>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Hoặc tiếp tục với</span>
+            <div class="flex-1 h-px bg-light-outline-variant/60"></div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <button type="button" class="py-2.5 px-4 rounded-full border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-body text-label-md">Tiếp tục với Google</button>
+            <button type="button" class="py-2.5 px-4 rounded-full border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-body text-label-md">Facebook / Apple</button>
+          </div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="form-register" onsubmit="event.preventDefault(); window.location.href='profile.html';" class="hidden flex-col gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Tạo tài khoản Matcha Lab</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Nhận ngay ưu đãi 30% cho ly đầu tiên sau khi đăng ký.</p>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Họ và tên</span>
+            <input type="text" required placeholder="Trần Minh Anh" class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md">Số điện thoại</span>
+              <input type="tel" required placeholder="0908 123 456" class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant font-mono text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md">Ngày sinh (Nhận quà)</span>
+              <input type="date" class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+            </label>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Mật khẩu</span>
+            <input type="password" required placeholder="Tối thiểu 8 ký tự..." class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+          </label>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors">Đăng ký &amp; Nhận Voucher 30%</button>
+        </form>
+
+        <!-- Forgot Password Form -->
+        <form id="form-forgot" onsubmit="event.preventDefault(); alert('Đã gửi liên kết đặt lại mật khẩu!'); switchAuth('login');" class="hidden flex-col gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Khôi phục mật khẩu</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Nhập Email hoặc Số điện thoại đã đăng ký để nhận mã OTP xác nhận.</p>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md">Email hoặc Số điện thoại</span>
+            <input type="text" required placeholder="minhanh@gmail.com" class="px-4 py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-md">
+          </label>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">Gửi mã xác nhận</button>
+          <button type="button" onclick="switchAuth('login')" class="font-body text-label-md text-light-primary hover:underline self-center">← Quay lại đăng nhập</button>
+        </form>
+      </div>
+
+      <!-- Right: Brand Member Perks Banner -->
+      <div class="lg:col-span-6 bg-light-primary-container text-light-on-primary p-8 lg:p-12 flex flex-col justify-between gap-6">
+        <div class="flex flex-col gap-3">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-primary self-start font-body text-label-sm">Đặc quyền thành viên mới</span>
+          <h2 class="font-headline text-display-md text-light-on-primary text-balance">Tặng ngay 1 Voucher giảm 30% khi gia nhập Lab!</h2>
+          <p class="font-body text-body-md text-light-on-primary/85">Tích điểm đổi ly miễn phí, quà tặng tháng sinh nhật và ưu đãi Mua 1 Tặng 1 mỗi thứ 4 hàng tuần.</p>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoAPGb5JPgH5kTP5kmu6RsBgezIuan-1SGT0rs1c3zZuTjfbep388b4_LHsov7C8DMY0LF7xAKw6xe7fy-4WxwxvMfHOMboKy5I2cqb5Chvvkvgyp6FNSFPmmryCCVCMILqZwZXcLRHU4yygohAhjBfT15nKw3xo2oZDoInpDzU3n_7IZmYTVltcGxVb6Y2irXUjEurD51Es31uWlT5KlgaZkgtSGd9MAKQvl1s_VUeK9mkJjhBC9L1Jc" alt="Matcha Lab Member Perks" class="w-full h-64 object-cover rounded-xl border border-light-on-primary/20">
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function switchAuth(mode) {
+      document.getElementById('form-login').classList.toggle('hidden', mode !== 'login');
+      document.getElementById('form-login').classList.toggle('flex', mode === 'login');
+      document.getElementById('form-register').classList.toggle('hidden', mode !== 'register');
+      document.getElementById('form-register').classList.toggle('flex', mode === 'register');
+      document.getElementById('form-forgot').classList.toggle('hidden', mode !== 'forgot');
+      document.getElementById('form-forgot').classList.toggle('flex', mode === 'forgot');
+
+      document.getElementById('tab-login').className = mode === 'login' ? 'px-6 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors' : 'px-6 py-2 rounded-full text-light-on-surface-variant hover:text-light-primary font-body text-label-lg transition-colors';
+      document.getElementById('tab-register').className = mode === 'register' ? 'px-6 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors' : 'px-6 py-2 rounded-full text-light-on-surface-variant hover:text-light-primary font-body text-label-lg transition-colors';
+    }
+  </script>
+
+
+</body></html>
